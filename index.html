@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NEXORA - Premium fashion and lifestyle collection.">
+    <title>NEXORA | Fashion & Lifestyle</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Announcement -->
+    <div class="announcement">
+        FREE SHIPPING ON ORDERS ABOVE ₹1,999
+        <span> | </span>
+        NEW SEASON COLLECTION IS HERE
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <a href="#home" class="logo">NEXORA<span>.</span></a>
+
+        <nav class="nav" id="nav">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#collections">Collections</a>
+            <a href="#about">Our Story</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="icon-btn search-toggle" id="searchToggle" aria-label="Search">⌕</button>
+            <button class="icon-btn" id="wishlistHeader" aria-label="Wishlist">
+                ♡ <span class="count" id="wishlistCount">0</span>
+            </button>
+            <button class="icon-btn cart-trigger" id="cartTrigger" aria-label="Shopping cart">
+                🛍 <span class="count" id="cartCount">0</span>
+            </button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+        </div>
+    </header>
+
+    <!-- Search -->
+    <div class="search-panel" id="searchPanel">
+        <input type="search" id="searchInput" placeholder="Search shirts, shoes, watches...">
+        <button id="closeSearch" aria-label="Close search">✕</button>
+    </div>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="hero-image"></div>
+            <div class="hero-content">
+                <p class="eyebrow">THE NEW SEASON / 2026</p>
+                <h1>Style is a way<br>to <em>say who you are.</em></h1>
+                <p class="hero-text">
+                    Discover timeless essentials and modern statement pieces
+                    designed for the way you live.
+                </p>
+                <a href="#shop" class="btn btn-dark">EXPLORE COLLECTION <span>→</span></a>
+            </div>
+            <div class="hero-note">NEXORA / EST. 2026</div>
+        </section>
+
+        <!-- Benefits -->
+        <section class="benefits">
+            <div><span>✦</span> Premium Quality</div>
+            <div><span>↗</span> Easy Returns</div>
+            <div><span>◇</span> Secure Checkout</div>
+            <div><span>✈</span> Fast Delivery</div>
+        </section>
+
+        <!-- Categories -->
+        <section class="categories section" id="collections">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">FIND YOUR STYLE</p>
+                    <h2>Shop by <em>Category</em></h2>
+                </div>
+                <a href="#shop" class="text-link">VIEW ALL PRODUCTS →</a>
+            </div>
+
+            <div class="category-grid">
+                <button class="category-card" data-category="Men">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=85" alt="Men's fashion">
+                    <span>MEN'S COLLECTION</span>
+                    <strong>Explore →</strong>
+                </button>
+
+                <button class="category-card" data-category="Women">
+                    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=85" alt="Women's fashion">
+                    <span>WOMEN'S COLLECTION</span>
+                    <strong>Explore →</strong>
+                </button>
+
+                <button class="category-card" data-category="Shoes">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=85" alt="Fashion shoes">
+                    <span>FOOTWEAR</span>
+                    <strong>Explore →</strong>
+                </button>
+
+                <button class="category-card" data-category="Accessories">
+                    <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=800&q=85" alt="Accessories and watches">
+                    <span>ACCESSORIES</span>
+                    <strong>Explore →</strong>
+                </button>
+            </div>
+        </section>
+
+        <!-- Products -->
+        <section class="shop section" id="shop">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">CURATED FOR YOU</p>
+                    <h2>Discover Our <em>Products</em></h2>
+                    <p class="muted">Pieces you'll love. Styles you'll live in.</p>
+                </div>
+            </div>
+
+            <div class="shop-toolbar">
+                <div class="filter-list" id="filterList">
+                    <button class="filter-btn active" data-category="All">All</button>
+                    <button class="filter-btn" data-category="Men">Men</button>
+                    <button class="filter-btn" data-category="Women">Women</button>
+                    <button class="filter-btn" data-category="Shoes">Shoes</button>
+                    <button class="filter-btn" data-category="Accessories">Accessories</button>
+                </div>
+
+                <select id="sortSelect" aria-label="Sort products">
+                    <option value="featured">Featured</option>
+                    <option value="low">Price: Low to High</option>
+                    <option value="high">Price: High to Low</option>
+                    <option value="rating">Top Rated</option>
+                </select>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+                <!-- Products are rendered by script.js -->
+            </div>
+
+            <p class="no-results" id="noResults" hidden>No products found. Try another search.</p>
+        </section>
+
+        <!-- Promotional Banner -->
+        <section class="promo">
+            <div class="promo-image"></div>
+            <div class="promo-content">
+                <p class="eyebrow">THE NEXORA EDIT</p>
+                <h2>Less Ordinary.<br><em>More You.</em></h2>
+                <p>Find the pieces that make every day feel different.</p>
+                <a href="#shop" class="btn btn-light">SHOP THE EDIT →</a>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="about section" id="about">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=85" alt="Nexora fashion collection">
+            </div>
+            <div class="about-content">
+                <p class="eyebrow">THE NEXORA PHILOSOPHY</p>
+                <h2>Wear Your<br><em>Own Story.</em></h2>
+                <p>
+                    NEXORA is built around one simple idea: personal style
+                    should feel effortless. We bring together modern design,
+                    everyday comfort and timeless essentials.
+                </p>
+                <p>
+                    Explore pieces made to fit your life, your mood and your
+                    individuality.
+                </p>
+                <a href="#shop" class="text-link">DISCOVER NEXORA →</a>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter">
+            <p class="eyebrow">STAY IN THE LOOP</p>
+            <h2>A little style in<br><em>your inbox.</em></h2>
+            <p>Get updates about new arrivals and special offers.</p>
+            <form id="newsletterForm">
+                <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+                <button type="submit">SUBSCRIBE →</button>
+            </form>
+            <small id="newsletterMessage"></small>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo">NEXORA<span>.</span></a>
+                <p>Style that speaks. Quality that lasts.</p>
+            </div>
+
+            <div>
+                <h4>EXPLORE</h4>
+                <a href="#shop">All Products</a>
+                <a href="#collections">Collections</a>
+                <a href="#about">Our Story</a>
+            </div>
+
+            <div>
+                <h4>CUSTOMER CARE</h4>
+                <a href="#footer">Shipping & Delivery</a>
+                <a href="#footer">Returns & Exchanges</a>
+                <a href="#footer">Help Centre</a>
+            </div>
+
+            <div>
+                <h4>CONTACT</h4>
+                <p>hello@nexora.store</p>
+                <p>+91 98765 43210</p>
+                <p>Chennai, Tamil Nadu</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom" id="footer">
+            <p>© 2026 NEXORA. All rights reserved.</p>
+            <p>MADE FOR YOUR EVERYDAY.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Drawer -->
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+        <div class="drawer-header">
+            <div>
+                <p class="eyebrow">YOUR SELECTION</p>
+                <h2>Shopping Bag <span id="drawerCount">(0)</span></h2>
+            </div>
+            <button class="close-btn" id="closeCart" aria-label="Close cart">✕</button>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-empty" id="cartEmpty">
+            <div>♡</div>
+            <h3>Your bag is empty</h3>
+            <p>Find something you'll love.</p>
+            <button class="btn btn-dark" id="continueShopping">EXPLORE PRODUCTS</button>
+        </div>
+
+        <div class="cart-summary" id="cartSummary">
+            <div><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div>
+            <div><span>Delivery</span><strong id="cartDelivery">₹0</strong></div>
+            <div class="total-row"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+            <p>Free delivery on orders above ₹1,999.</p>
+            <button class="btn btn-dark checkout-btn" id="checkoutBtn">PROCEED TO CHECKOUT →</button>
+        </div>
+    </aside>
+
+    <!-- Quick View Modal -->
+    <div class="modal" id="quickViewModal">
+        <div class="modal-box quick-view-box">
+            <button class="close-btn modal-close" data-close="quickViewModal">✕</button>
+            <div id="quickViewContent"></div>
+        </div>
+    </div>
+
+    <!-- Wishlist Drawer -->
+    <aside class="wishlist-drawer" id="wishlistDrawer">
+        <div class="drawer-header">
+            <div>
+                <p class="eyebrow">YOUR FAVOURITES</p>
+                <h2>Wishlist</h2>
+            </div>
+            <button class="close-btn" id="closeWishlist">✕</button>
+        </div>
+        <div id="wishlistItems"></div>
+    </aside>
+
+    <!-- Checkout Modal -->
+    <div class="modal" id="checkoutModal">
+        <div class="modal-box checkout-box">
+            <button class="close-btn modal-close" data-close="checkoutModal">✕</button>
+            <p class="eyebrow">ALMOST YOURS</p>
+            <h2>Complete Your <em>Order</em></h2>
+            <p class="muted checkout-intro">Enter your details to prepare your order.</p>
+
+            <form id="checkoutForm">
+                <label for="customerName">Full Name</label>
+                <input type="text" id="customerName" required placeholder="Your full name">
+
+                <label for="customerPhone">Phone Number</label>
+                <input type="tel" id="customerPhone" required pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number">
+
+                <label for="customerEmail">Email Address</label>
+                <input type="email" id="customerEmail" required placeholder="you@example.com">
+
+                <label for="customerAddress">Delivery Address</label>
+                <textarea id="customerAddress" rows="3" required placeholder="House number, street, city, pincode"></textarea>
+
+                <div class="checkout-total">
+                    <span>Order Total</span>
+                    <strong id="checkoutTotal">₹0</strong>
+                </div>
+
+                <button type="submit" class="btn btn-dark checkout-btn">PLACE DEMO ORDER →</button>
+                <p class="demo-note">Demo checkout only. No payment will be collected.</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast" role="status"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
